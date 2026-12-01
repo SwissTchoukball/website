@@ -21,8 +21,19 @@ export default class Team {
     }
 
     // Hard-coded override for teams that have a different logo than their club
+    // TODO: Move this to Directus
     let slug;
-    if (this.name.includes('Geneva Dragons')) {
+    if (this.name.includes('Geneva Dragons Women')) {
+      slug = 'geneva_dragons_women';
+    } else if (this.name.includes('Geneva Dragons Girls')) {
+      slug = 'geneva_dragons_girls';
+    } else if (this.name.includes('Geneva Young Dragons')) {
+      slug = 'geneva_young_dragons';
+    } else if (this.name.includes('Geneva Dragons M21')) {
+      slug = 'geneva_dragons_m21';
+    } else if (this.name.includes('Geneva Dragons M18')) {
+      slug = 'geneva_dragons_m18';
+    } else if (this.name.includes('Geneva Dragons')) {
       slug = 'geneva_dragons';
     } else if (this.name.includes('Geneva Flames')) {
       slug = 'geneva_flames';
@@ -46,6 +57,8 @@ export default class Team {
       slug = 'team_vaud';
     } else if (this.name.includes('Carouge Lions')) {
       slug = 'carouge_lions';
+    } else if (this.name.includes('MeyriNyon Pankers')) {
+      slug = 'meyrinyon_pankers';
     }
 
     if (slug) {
