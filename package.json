@@ -51,7 +51,7 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@nuxt/eslint": "^1.17.0",
-    "@nuxtjs/i18n": "^10.7.0",
+    "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/stylelint-module": "^5.2.1",
     "@types/nodemailer": "^8.0.2",
     "@vueuse/core": "^15.1.0",
