@@ -34,7 +34,7 @@
     "@vueuse/components": "^15.1.0",
     "date-fns": "^4.4.0",
     "flickr-sdk": "^7.1.0",
-    "html-entities": "^2.6.0",
+    "html-entities": "^2.6.1",
     "linkify-string": "^4.4.0",
     "linkifyjs": "^4.3.3",
     "nostics": "^1.4.0",
